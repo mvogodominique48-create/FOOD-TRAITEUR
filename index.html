@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD TRAITEUR</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a932da47c7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+    <img src="FOOD TRAITEUR.png" class="logo" alt="Logo">
+    <div class="menu">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#Produits">Nos services</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+    </header>
+    <body>
+        <div class="slider">
+  <div class="slide active" style="background-image: url('photocft1.jpeg');">
+    <div class="slide-content">
+      <h1>Bienvenue chez FOODS TRAITEUR</h1>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image: url('fruits2.jpeg');">
+    <div class="slide-content">
+      <h1> meilleurs dans le domaine de la restauration</h1>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image: url('imgfruits3.jpeg');">
+    <div class="slide-content">
+      <h1>Découvrez nos chef-oeuvres</h1>
+    </div>
+  </div>
+</div>
+<script>
+  let index = 0;
+  const slides = document.querySelectorAll(".slide");
+
+  function showSlide() {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+    index = (index + 1) % slides.length;
+  }
+
+  setInterval(showSlide, 3000);
+</script>
+<section id="Produits">
+    <h1 class="souligner">NOS SERVICES</h1>
+    <h2 class="h2">TABLES DE FRUITS</h2>
+    <div class="images">
+        <ul>
+            <li class="paire">
+                <div>
+                    <img src="fruitsdess.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="fruitsdess2.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="imgfruits1.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="fruits2.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section id="chaussure">
+    <h2 class="h2">BUFFETS</h2>
+    <div class="images">
+        <ul>
+            <li class="paire">
+                <div>
+                    <img src="photoft1.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="photoft2.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="photoft3.jpeg" alt="Chaussure 1">
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="photoft4.jpeg" alt="Chaussure 1">
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section id="Produits">
+    <h2 class="h2">FORMATION</h2>
+    <div class="images">
+        <ul>
+            <li class="paire">
+                <div>
+                    <img src="formation5.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="formation2.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="formation3.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+                <li class="paire">
+                <div>
+                    <img src="formation4.jpeg" alt="Chaussure 1">
+                    <h3></h3>
+                </li>
+            </ul>
+        </div>
+        <!-- footer section-->
+    <section class="footer" id="Contact">
+                    <footer>
+                    <div class="footer-content">
+                        <img src="FOOD TRAITEUR.png" alt="Logo Matanga" class="footer-logo">
+                        <p></p>
+                        <div class="contact-info">
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        CONTACT (APPELS/SMS/WHATSAPP) : 659525123
+    </p>
+
+    <p>
+        <i class="fa-solid fa-location-dot"></i>
+        LIEU : YAOUNDE, EMANA PONT
+    </p>
+</div>
+                        
+
+</body>
+</html>
